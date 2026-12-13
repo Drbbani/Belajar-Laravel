@@ -31,7 +31,6 @@ class ProductController extends Controller
 
     public function store(Request $request)
     {
-        // validasi setiap data yang diinputkan
         $request->validate([
             'name_product' => 'required|min:4|max:20',
             'stock_product' => 'required|integer|min:0',
